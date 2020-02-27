@@ -123,6 +123,7 @@ $apiKey = config('api.key');
 {{ Carbon::createFromFormat('Y-d-m H-i', $object->ordered_at)->format('m-d') }}
 ```
 > Good:
+```php
 // Model
 protected $dates = ['ordered_at', 'created_at', 'updated_at']
 public function getMonthDayAttribute($date)
