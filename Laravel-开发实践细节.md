@@ -37,7 +37,7 @@
 | Table column | 带着模型名称的蛇形命名 | meta_title | ~~MetaTitle; article_meta_title~~ |
 | Foreign key | 带_id后缀的单数型号名称 | article_id | ~~ArticleId, id_article, articles_id~~ |
 | Primary key | - | id | ~~custom_id~~ |
-| Migration | - | 2017_01_01_000000_create_articles_table | ~~2017_01_01_000000_articles~~ |
+| Migration | - | 2017_01_01_000000_ create_articles_table | ~~2017_01_01_000000_articles~~ |
 | Method | 小驼峰命名 | getAll | ~~get_all~~ |
 | Method in resource controller | 具体看表格 | store | ~~saveArticle~~ |
 | Method in test class | 小驼峰命名 | testGuestCannotSeeArticle | ~~test_guest_cannot_see_article~~ |
