@@ -1,5 +1,5 @@
 ## 禁用时间戳
-如果数据表没有这两个字段，保存数据时 Model::create($arrayOfValues); ——会看到 SQL error。Laravel 在自动填充 created_at / updated_at 的时候，无法找到这两个字段。禁用自动填充时间戳，只需要在 Eloquent Model 添加上一个属性：
+如果数据表没有这两个字段，保存数据时`Model::create($arrayOfValues);`会看到 `SQL error。Laravel` 在自动填充 `created_at / updated_at` 的时候，无法找到这两个字段。禁用自动填充时间戳，只需要在 `Eloquent Model` 添加上一个属性：
 ```php
 class Role extends Model
 {
@@ -10,7 +10,7 @@ class Role extends Model
 ```
 
 ## 修改时间戳默认列表
-假如当前使用的是非 Laravel 类型的数据库，也就是你的时间戳列的命名方式与此不同该怎么办？ 也许，它们分别叫做 create_time 和 update_time。恭喜，你也可以在模型种这么定义：
+假如当前使用的是非 `Laravel` 类型的数据库，也就是你的时间戳列的命名方式与此不同该怎么办？ 也许，它们分别叫做 `create_time` 和 `update_time`。恭喜，你也可以在模型种这么定义：
 ```php
 class Role extends Model
 {
@@ -19,7 +19,7 @@ class Role extends Model
 ...
 ```
 ## 修改时间戳日期/时间格式
-默认情况下，时间戳自动格式为 'Y-m-d H:i:s'。 如果您需要自定义时间戳格式, 可以在你的模型中设置 $dateFormat属性。这个属性确定日期在数据库中的存储格式，以及在序列化成数组或JSON时的格式：
+默认情况下，时间戳自动格式为 `Y-m-d H:i:s`。 如果您需要自定义时间戳格式, 可以在你的模型中设置 `$dateFormat`属性。这个属性确定日期在数据库中的存储格式，以及在序列化成数组或JSON时的格式：
 ```php
 class Flight extends Model
 {
@@ -33,7 +33,7 @@ class Flight extends Model
 ```
 
 ## 多对多: 带时间戳的中间表
-当在多对多的关联中，时间戳不会自动填充，例如 用户表 users 和 角色表roles的中间表role_user。在这个模型中您可以这样定义关系：
+当在多对多的关联中，时间戳不会自动填充，例如 用户表 `users` 和 角色表`roles`的中间表`role_user`。在这个模型中您可以这样定义关系：
 ```php
 class User extends Model
 {
